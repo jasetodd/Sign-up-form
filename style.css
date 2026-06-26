@@ -1,68 +1,64 @@
-/*
-  Josh's Custom CSS Reset
-  https://www.joshwcomeau.com/css/custom-css-reset/
-*/
-
 *,
 *::before,
 *::after {
   box-sizing: border-box;
-}
-
-*:not(dialog) {
   margin: 0;
+  padding: 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  html {
-    interpolate-size: allow-keywords;
-  }
+/* background colour ✔️
+flex plant backgrond
+position header and div with transparent bg
+form background colour + shadow
+create variable for all left padding?  
+set fonts
+mess about with form format
+style button
+
+*/
+
+:root {
+  --marg: 22px;
 }
 
 body {
-  line-height: 1.5;
-  -webkit-font-smoothing: antialiased;
+  background-color: #f9fafb;
+  display: flex;
+  flex-direction: row;
 }
 
-img,
-picture,
-video,
-canvas,
-svg {
-  display: block;
-  max-width: 100%;
+img {
+  height: 100vh;
+  position: absolute;
+  width: 600px;
 }
 
-input,
-button,
-textarea,
-select {
-  font: inherit;
+.logo {
+  position: absolute;
+  top: 20%;
+  background-color: #00000063;
+  width: 600px;
+  height: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-p,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  overflow-wrap: break-word;
+h1 {
+  color: white;
 }
 
-p {
-  text-wrap: pretty;
-}
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  text-wrap: balance;
+main {
+  position: absolute;
+  left: 600px;
+  background-color: white;
+  height: 100%;
+  padding: var(--marg);
+  width: auto;
 }
 
-#root,
-#__next {
-  isolation: isolate;
+.main-form {
+  background-color: #ffffff;
+  box-shadow: 0px 5px 3px #dcddde;
+  width: 100vmax;
 }

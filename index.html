@@ -4,10 +4,74 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
-    <title>Document</title>
+    <title>Sign-up Form</title>
   </head>
   <body>
-    <h1>test</h1>
+    <header>
+      <img src="assets/photo-1585202900225-6d3ac20a6962.avif" alt="">
+      <div class="logo">
+        <h1>Odin</h1>
+      </div>
+    </header>
+
+    <main>
+      <div class="about">
+        <h2>
+          This is not a real online service! you know you need something like this
+          in your life to help you realise your deepest dreams. Sign up
+          <em>now</em> to get started. <span>You <em>know</em> you want to.</span>
+        </h2>
+      </div>
+
+      <div class="main-form">
+        <form action="#" method="get">
+          <div class="form-main">
+            <legend>Let's do this!</legend>
+            <label for="first-name">First Name:</label>
+            <input
+              type="text"
+              id="first-name"
+              name="first-name"
+              placeholder="Jalto"
+              required
+            />
+            <label for="last-name">Last Name:</label>
+            <input
+              type="text"
+              id="last-name"
+              name="last-name"
+              placeholder="last"
+              required
+            />
+            <label for="email">Email</label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="blah@example.co.uk"
+              required
+            />
+            <label for="number">Phone Number</label>
+            <input
+              type="number"
+              name="number"
+              id="number"
+              placeholder="07533254896"
+            />
+            <label for="pass">Password</label>
+            <input type="password" name="pass" id="pass" required />
+            <label for="pass">Confirm Password</label>
+            <input type="password" name="pass" id="pass" required />
+          </div>
+      </div>
+        <div class="create-or-login">
+          <button type="submit">Create Account</button>
+                </form>
+                <h3>
+          Already have an account? <a href="https://www.google.co.uk">Log in</a>
+                </h3>
+        </div>
+    </main>
     <script src="script.js"></script>
   </body>
 </html>
