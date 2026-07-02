@@ -8,25 +8,30 @@
   </head>
   <body>
     <header>
-      <img src="assets/photo-1585202900225-6d3ac20a6962.avif" alt="">
+      <img src="assets/photo-1585202900225-6d3ac20a6962.avif" alt="" />
       <div class="logo">
-        <h1><img src="assets/odin-lined.png " alt="Bearded man's outline">Odin</h1>
+        <h1>
+          <img src="assets/odin-lined.png " alt="Bearded man's outline" />Odin
+        </h1>
       </div>
     </header>
 
     <main>
       <div class="about">
         <h2>
-          This is not a real online service! you know you need something like this in your life to help you realise your deepest dreams. Sign up
-          <em>now</em> to get started. <p>You <em>know</em> you want to.</p>
+          This is not a real online service! you know you need something like
+          this in your life to help you realise your deepest dreams. Sign up
+          <em>now</em> to get started.
         </h2>
+        <p>You <em>know</em> you want to.</p>
       </div>
 
-      <div class="form-box">
-        <form action="#" method="get">
-          <legend>Let's do this!</legend>
-          <div class="form-proper">
-            <div class="row">
+      <form action="#" method="get">
+        <div class="form-box">
+          <fieldset>
+            <legend>Let's do this!</legend>
+
+            <div class="form-proper">
               <div class="item">
                 <label for="first-name">First Name:</label>
                 <input
@@ -37,6 +42,7 @@
                   required
                 />
               </div>
+
               <div class="item">
                 <label for="last-name">Last Name:</label>
                 <input
@@ -47,46 +53,58 @@
                   required
                 />
               </div>
-            </div>
-            <div class="row">
+
               <div class="item">
                 <label for="email">Email:</label>
                 <input
                   type="email"
-                  name="email"
                   id="email"
+                  name="email"
                   placeholder="blah@example.co.uk"
                   required
                 />
               </div>
+
               <div class="item">
                 <label for="number">Phone Number:</label>
                 <input
-                  type="number"
-                  name="number"
+                  type="tel"
                   id="number"
+                  name="number"
                   placeholder="07533254896"
                 />
               </div>
-            </div>
-            <div class="row">
+
               <div class="item">
                 <label for="pass">Password:</label>
-                <input type="password" name="pass" id="pass" required />
-                <label for="pass">Confirm Password:</label>
-                <input type="password" name="pass" id="pass" required />
+                <input type="password" id="pass" name="pass" required />
+              </div>
+
+              <div class="item">
+                <label for="confirm-pass">Confirm Password:</label>
+                <input
+                  type="password"
+                  id="confirm-pass"
+                  name="confirm-pass"
+                  required
+                />
               </div>
             </div>
-          </div>
-      </div>
+          </fieldset>
+        </div>
+
         <div class="create-or-login">
           <button type="submit">Create Account</button>
-                </form>
-                <h3>
-          Already have an account? <a href="https://www.google.co.uk">Log in</a>
-                </h3>
+
+          <h3>
+            Already have an account?
+            <a href="https://www.google.co.uk">Log in</a>
+          </h3>
         </div>
+      </form>
     </main>
+
+    <script src="script.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

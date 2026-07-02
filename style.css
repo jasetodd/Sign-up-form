@@ -88,8 +88,18 @@ main {
 .form-box {
   background-color: #ffffff;
   box-shadow: 0px 5px 3px #dcddde;
-  height: 30%;
+  height: auto;
   padding: var(--marg);
+}
+
+.form-proper {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+fieldset {
+  border: 0;
 }
 
 legend {
@@ -99,10 +109,9 @@ legend {
 }
 
 .item {
-  margin-bottom: 2rem;
   display: flex;
-  flex-wrap: wrap;
-  width: 300px;
+  flex-direction: column;
+  width: 250px;
 }
 
 .create-or-login {
@@ -114,4 +123,5 @@ input,
 select,
 textarea {
   font: inherit;
+  font-size: 100%;
 }
