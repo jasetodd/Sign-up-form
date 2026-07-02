@@ -17,13 +17,16 @@ position header and div with transparent bg✔️
 form background colour + shadow✔️
 create variable for all left padding?  ❓
 set fonts✔️
-style button
-mess about with form format
+mess about with form format✔️
+style button✔️
+change link style✔️
+form tweaks
 
 */
 
 :root {
   --marg: 22px;
+  --shadow: 0px 5px 3px #dcddde;
 }
 
 body {
@@ -36,8 +39,8 @@ header {
   position: relative;
 }
 
-img {
-  height: 100vh;
+header >img {
+  min-height: 100vh;
   width: 800px;
 }
 
@@ -78,16 +81,25 @@ main {
 .about {
   height: 30%;
   padding: var(--marg);
-  width: 50%;
+  width: 59%;
+  height: auto;
 }
 
-.about p {
+h2 {
   margin-top: 20px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  font-size: 100%;
 }
 
 .form-box {
   background-color: #ffffff;
-  box-shadow: 0px 5px 3px #dcddde;
+  box-shadow: var(--shadow);
   height: auto;
   padding: var(--marg);
 }
@@ -96,6 +108,7 @@ main {
   display: grid;
   gap: 1.5rem;
   grid-template-columns: repeat(2, 1fr);
+  width: 700px;
 }
 
 fieldset {
@@ -113,15 +126,39 @@ legend {
   flex-direction: column;
   width: 250px;
 }
+input {
+  border-radius: 2px;
+  border: black solid 1px;
+}
+
+input:focus {
+  outline: none;
+  border: blue solid 1px;
+  border-radius: 2px;
+}
+
+input:user-invalid {
+  outline: none;
+  border: red dashed 1px;
+}
 
 .create-or-login {
   padding: var(--marg);
 }
 
-button,
-input,
-select,
-textarea {
-  font: inherit;
-  font-size: 100%;
+button {
+  color: white;
+  background-color: #596d48;
+  border-radius: 5px;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  box-shadow: var(--shadow);
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+}
+
+a {
+  text-decoration: none;
+  color: #596d48;
 }

@@ -23,7 +23,7 @@
           this in your life to help you realise your deepest dreams. Sign up
           <em>now</em> to get started.
         </h2>
-        <p>You <em>know</em> you want to.</p>
+        <h2>You <em>know</em> you want to.</h2>
       </div>
 
       <form action="#" method="get">
@@ -33,7 +33,7 @@
 
             <div class="form-proper">
               <div class="item">
-                <label for="first-name">First Name:</label>
+                <label for="first-name">First Name</label>
                 <input
                   type="text"
                   id="first-name"
@@ -44,7 +44,7 @@
               </div>
 
               <div class="item">
-                <label for="last-name">Last Name:</label>
+                <label for="last-name">Last Name</label>
                 <input
                   type="text"
                   id="last-name"
@@ -55,7 +55,7 @@
               </div>
 
               <div class="item">
-                <label for="email">Email:</label>
+                <label for="email">Email</label>
                 <input
                   type="email"
                   id="email"
@@ -66,26 +66,37 @@
               </div>
 
               <div class="item">
-                <label for="number">Phone Number:</label>
+                <label for="number">Phone Number</label>
                 <input
                   type="tel"
                   id="number"
                   name="number"
                   placeholder="07533254896"
+                  pattern="^(?:0|\(?\+44\)?\s?|0044\s?)[1-9](?:[\d\s\-\(\)]{8,11})$"
+                  required
                 />
               </div>
 
               <div class="item">
-                <label for="pass">Password:</label>
-                <input type="password" id="pass" name="pass" required />
+                <label for="pass">Password</label>
+                <input
+                  type="password"
+                  id="pass"
+                  name="pass"
+                  placeholder="******"
+                  pattern=".{8,}"
+                  required
+                />
               </div>
 
               <div class="item">
-                <label for="confirm-pass">Confirm Password:</label>
+                <label for="confirm-pass">Confirm Password</label>
                 <input
                   type="password"
                   id="confirm-pass"
                   name="confirm-pass"
+                  placeholder="******"
+                  pattern=".{8,}"
                   required
                 />
               </div>
